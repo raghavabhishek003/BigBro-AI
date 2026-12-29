@@ -221,3 +221,21 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# BigBro AI - Local data and secrets
+.env.*
+!.env.example
+
+# Uploaded user documents
+data/uploads/*
+!data/uploads/.gitkeep
+
+# Local vector database
+data/chroma_db/
+
+# Application logs
+logs/
+*.log
+
+# macOS system files
+.DS_Store

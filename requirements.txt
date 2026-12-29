@@ -1,0 +1,19 @@
+# BigBro AI - Initial Dependencies
+
+# Web UI
+streamlit
+
+# LLM & Configuration
+google-genai
+python-dotenv
+
+# Vector Storage & Embeddings
+chromadb
+sentence-transformers
+
+# Document Processing & Retrieval
+pymupdf
+rank-bm25
+
+# Testing
+pytest
